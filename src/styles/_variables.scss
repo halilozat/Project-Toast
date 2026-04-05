@@ -1,0 +1,93 @@
+// ======================
+// Colors
+// ======================
+
+// Notification types
+$color-success: #22c55e;
+$color-error: #ef4444;
+$color-warning: #f59e0b;
+$color-info: #3b82f6;
+
+// UI colors
+$color-panel-bg: #ffffff;
+$color-page-bg: #f3f4f6;
+$color-preview-bg: #e5e7eb;
+$color-text-primary: #1f2937;
+$color-text-secondary: #6b7280;
+$color-border: #d1d5db;
+$color-code-bg: #1e293b;
+$color-white: #ffffff;
+
+// ======================
+// Typography
+// ======================
+
+$font-family-base: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+$font-family-mono: 'SF Mono', SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace;
+
+$font-size-xs: 0.75rem;   // 12px
+$font-size-sm: 0.875rem;  // 14px
+$font-size-md: 1rem;      // 16px
+$font-size-lg: 1.125rem;  // 18px
+$font-size-xl: 1.5rem;    // 24px
+
+$font-weight-regular: 400;
+$font-weight-medium: 500;
+$font-weight-semibold: 600;
+$font-weight-bold: 700;
+
+// ======================
+// Spacing
+// ======================
+
+$spacing-xs: 0.25rem;  // 4px
+$spacing-sm: 0.5rem;   // 8px
+$spacing-md: 1rem;     // 16px
+$spacing-lg: 1.5rem;   // 24px
+$spacing-xl: 2rem;     // 32px
+
+// ======================
+// Layout
+// ======================
+
+$layout-max-width: 1200px;
+$toast-edge-margin: 16px;
+$toast-stack-gap: 8px;
+
+// ======================
+// Borders
+// ======================
+
+$border-radius-sm: 4px;
+$border-radius-md: 6px;
+$border-radius-lg: 8px;
+$border-radius-full: 9999px;
+
+// ======================
+// Shadows
+// ======================
+
+$shadow-card: 0 1px 3px rgba(0, 0, 0, 0.1), 0 1px 2px rgba(0, 0, 0, 0.06);
+$shadow-toast: 0 4px 12px rgba(0, 0, 0, 0.15);
+
+// ======================
+// Breakpoints
+// ======================
+
+$breakpoint-small: 480px;
+$breakpoint-mobile: 768px;
+$breakpoint-tablet: 1024px;
+
+// ======================
+// Transitions
+// ======================
+
+$transition-fast: 150ms ease;
+$transition-base: 250ms ease;
+$transition-slow: 350ms ease;
+
+// ======================
+// Touch targets
+// ======================
+
+$touch-target-min: 44px;

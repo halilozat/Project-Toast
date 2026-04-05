@@ -10,7 +10,7 @@
 - Install dependencies: pinia, nanoid
 - Install dev dependencies: sass, @vue/test-utils, jest
 - Verify `npm run dev` starts successfully
-- **Status**: [ ]
+- **Status**: [x]
 
 ### Task 1.2: Project Structure & Base Styles
 

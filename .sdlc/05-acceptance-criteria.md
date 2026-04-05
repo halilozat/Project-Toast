@@ -78,4 +78,4 @@
 - [ ] Types and styles are in separate files
 - [ ] Pinia stores are properly typed
 - [ ] Path aliases used consistently (@/)
-- [ ] Build succeeds without errors (`npm run dev`)
+- [x] Build succeeds without errors (`npm run dev`)
