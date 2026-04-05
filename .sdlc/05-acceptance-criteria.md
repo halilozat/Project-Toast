@@ -76,6 +76,6 @@
 - [ ] No TypeScript `any` types
 - [ ] All components use Vue 3 Composition API with `<script setup>`
 - [x] Types and styles are in separate files
-- [ ] Pinia stores are properly typed
+- [x] Pinia stores are properly typed
 - [ ] Path aliases used consistently (@/)
 - [x] Build succeeds without errors (`npm run dev`)
