@@ -41,7 +41,7 @@
 - [ ] Saved presets appear in the preset list
 - [ ] User can load a preset to populate all configuration fields
 - [ ] User can delete a saved preset
-- [ ] Presets persist across page reloads (localStorage)
+- [x] Presets persist across page reloads (localStorage)
 - [ ] Preset list shows type indicator dot, name, duration, and position
 
 ## AC-6: Animation Styles (Bonus)
