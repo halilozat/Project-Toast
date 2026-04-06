@@ -27,13 +27,13 @@
 
 ## AC-4: Notification Display
 
-- [ ] Clicking "Show Notification" triggers a toast at the configured position
-- [ ] Notification auto-dismisses after configured duration
-- [ ] Persistent notifications do not auto-dismiss
-- [ ] Close button dismisses the notification immediately
-- [ ] Multiple notifications stack vertically without overlapping
-- [ ] Top positions stack downward, bottom positions stack upward
-- [ ] Entrance and exit animations play smoothly
+- [x] Clicking "Show Notification" triggers a toast at the configured position
+- [x] Notification auto-dismisses after configured duration
+- [x] Persistent notifications do not auto-dismiss
+- [x] Close button dismisses the notification immediately
+- [x] Multiple notifications stack vertically without overlapping
+- [x] Top positions stack downward, bottom positions stack upward
+- [x] Entrance and exit animations play smoothly
 
 ## AC-5: Preset Management
 
@@ -46,10 +46,10 @@
 
 ## AC-6: Animation Styles (Bonus)
 
-- [ ] User can select animation style: Fade, Slide, Bounce
-- [ ] Selected animation applies to both preview and triggered notifications
-- [ ] Slide direction matches notification position
-- [ ] Animations are smooth (60fps)
+- [x] User can select animation style: Fade, Slide, Bounce
+- [x] Selected animation applies to both preview and triggered notifications
+- [x] Slide direction matches notification position
+- [x] Animations are smooth (60fps)
 
 ## AC-7: Code Export (Bonus)
 

@@ -1,6 +1,17 @@
 <script setup lang="ts">
 import ConfigurationPanel from '@/components/config/ConfigurationPanel.vue'
 import PreviewPanel from '@/components/preview/PreviewPanel.vue'
+import NotificationContainer from '@/components/notification/NotificationContainer.vue'
+import { useConfigStore } from '@/stores/configStore'
+import { useNotifications } from '@/composables/useNotifications'
+
+const configStore = useConfigStore()
+const { showNotification } = useNotifications()
+
+function handleShowNotification(): void {
+  const { id: _id, ...config } = configStore.currentConfig
+  showNotification(config)
+}
 </script>
 
 <template>
@@ -15,9 +26,11 @@ import PreviewPanel from '@/components/preview/PreviewPanel.vue'
       </section>
 
       <section class="app__panel app__panel--preview">
-        <PreviewPanel />
+        <PreviewPanel @show-notification="handleShowNotification" />
       </section>
     </main>
+
+    <NotificationContainer />
   </div>
 </template>
 
