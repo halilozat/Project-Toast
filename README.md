@@ -70,8 +70,10 @@ src/
 ### Bonus
 
 - Animation styles: Fade, Slide, Bounce
-- Code export with copy to clipboard
+- Code export with syntax highlighting and copy to clipboard
 - Progress bar showing remaining time before auto-dismiss
+- Reduced motion support (`prefers-reduced-motion`)
+- Keyboard accessibility with focus-visible indicators
 
 ## Assumptions
 
@@ -92,6 +94,19 @@ src/
 | SCSS            | Styling              |
 | Jest            | Testing              |
 | nanoid          | ID generation        |
+
+## Testing
+
+3 test suites with 15 tests covering:
+
+- **configStore** — Default values, type-color sync, partial updates, reset, code export
+- **presetStore** — Save/load/delete, localStorage persistence, empty name guard
+- **useNotifications** — Show, auto-dismiss timing, persistent mode, manual dismiss, position grouping
+
+```bash
+npm run test       # Run all tests
+npm run test:watch # Run in watch mode
+```
 
 ## Documentation
 
