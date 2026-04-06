@@ -78,13 +78,5 @@ function handleShowNotification(): void {
     }
   }
 
-  &__placeholder {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    min-height: 200px;
-    color: $color-text-secondary;
-    font-size: $font-size-md;
-  }
 }
 </style>

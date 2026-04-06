@@ -1,6 +1,5 @@
 <script setup lang="ts">
 import { computed } from 'vue'
-import { nanoid } from 'nanoid'
 import { useConfigStore } from '@/stores/configStore'
 import type { NotificationConfig } from '@/types/notification'
 import ToastNotification from '@/components/notification/ToastNotification.vue'
@@ -22,6 +21,10 @@ const previewPositionClass = computed<string>(() => {
   const pos = configStore.config.position
   return `preview-panel__toast--${pos}`
 })
+
+const canShow = computed<boolean>(() => {
+  return configStore.config.title.trim().length > 0
+})
 </script>
 
 <template>
@@ -36,14 +39,19 @@ const previewPositionClass = computed<string>(() => {
 
     <button
       class="preview-panel__show-btn"
+      :disabled="!canShow"
       @click="emit('showNotification')"
     >
       Show Notification
     </button>
 
-    <PresetList />
+    <div class="preview-panel__section">
+      <PresetList />
+    </div>
 
-    <CodeExport />
+    <div class="preview-panel__section">
+      <CodeExport />
+    </div>
   </div>
 </template>
 
@@ -119,9 +127,18 @@ const previewPositionClass = computed<string>(() => {
       background-color: $color-success-hover;
     }
 
+    &:disabled {
+      opacity: 0.5;
+      cursor: not-allowed;
+    }
+
     @include respond-to('mobile') {
       @include touch-target;
     }
+  }
+
+  &__section {
+    margin-top: $spacing-lg;
   }
 }
 </style>
