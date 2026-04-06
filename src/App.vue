@@ -41,13 +41,14 @@ function handleShowNotification(): void {
   padding: $spacing-lg;
 
   &__header {
-    max-width: $layout-max-width;
-    margin: 0 auto $spacing-lg;
+    background-color: $color-white;
+    margin: (-$spacing-lg) (-$spacing-lg) $spacing-lg;
+    padding: $spacing-md $spacing-lg;
   }
 
   &__title {
-    font-size: $font-size-xl;
-    font-weight: $font-weight-semibold;
+    font-size: $font-size-md;
+    font-weight: $font-weight-bold;
     color: $color-text-primary;
   }
 
