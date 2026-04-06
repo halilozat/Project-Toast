@@ -37,12 +37,12 @@
 
 ## AC-5: Preset Management
 
-- [ ] User can enter a preset name and save current configuration
-- [ ] Saved presets appear in the preset list
-- [ ] User can load a preset to populate all configuration fields
-- [ ] User can delete a saved preset
+- [x] User can enter a preset name and save current configuration
+- [x] Saved presets appear in the preset list
+- [x] User can load a preset to populate all configuration fields
+- [x] User can delete a saved preset
 - [x] Presets persist across page reloads (localStorage)
-- [ ] Preset list shows type indicator dot, name, duration, and position
+- [x] Preset list shows type indicator dot, name, duration, and position
 
 ## AC-6: Animation Styles (Bonus)
 

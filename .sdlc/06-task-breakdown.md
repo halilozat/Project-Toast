@@ -88,7 +88,7 @@
 - Build PresetList.vue (list with load/delete buttons, type indicators)
 - Add preset name input + save button
 - Wire to presetStore
-- **Status**: [ ]
+- **Status**: [x]
 
 ## Phase 5: Bonus Features
 

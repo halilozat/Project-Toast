@@ -4,6 +4,7 @@ import { nanoid } from 'nanoid'
 import { useConfigStore } from '@/stores/configStore'
 import type { NotificationConfig } from '@/types/notification'
 import ToastNotification from '@/components/notification/ToastNotification.vue'
+import PresetList from '@/components/preview/PresetList.vue'
 
 const configStore = useConfigStore()
 
@@ -38,6 +39,8 @@ const previewPositionClass = computed<string>(() => {
     >
       Show Notification
     </button>
+
+    <PresetList />
   </div>
 </template>
 
