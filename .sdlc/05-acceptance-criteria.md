@@ -2,22 +2,22 @@
 
 ## AC-1: Configuration Panel
 
-- [ ] User can select notification type (success, error, warning, info)
-- [ ] Selecting a type updates the default background color automatically
-- [ ] User can enter a custom title
-- [ ] User can enter a custom message
-- [ ] User can adjust duration via slider (1-10 seconds)
-- [ ] User can toggle persistent mode (duration becomes 0)
-- [ ] Slider is disabled when persistent is checked
-- [ ] User can select position from 6-option grid (TL, TC, TR, BL, BC, BR)
+- [x] User can select notification type (success, error, warning, info)
+- [x] Selecting a type updates the default background color automatically
+- [x] User can enter a custom title
+- [x] User can enter a custom message
+- [x] User can adjust duration via slider (1-10 seconds)
+- [x] User can toggle persistent mode (duration becomes 0)
+- [x] Slider is disabled when persistent is checked
+- [x] User can select position from 6-option grid (TL, TC, TR, BL, BC, BR)
 
 ## AC-2: Style Customization
 
-- [ ] User can pick background color via color input + hex field
-- [ ] User can pick text color via color input + hex field
-- [ ] Changing notification type resets background color to type default
-- [ ] User can toggle icon visibility
-- [ ] User can toggle close button visibility
+- [x] User can pick background color via color input + hex field
+- [x] User can pick text color via color input + hex field
+- [x] Changing notification type resets background color to type default
+- [x] User can toggle icon visibility
+- [x] User can toggle close button visibility
 
 ## AC-3: Live Preview
 
@@ -73,9 +73,9 @@
 
 ## AC-10: Code Quality
 
-- [ ] No TypeScript `any` types
-- [ ] All components use Vue 3 Composition API with `<script setup>`
+- [x] No TypeScript `any` types
+- [x] All components use Vue 3 Composition API with `<script setup>`
 - [x] Types and styles are in separate files
 - [x] Pinia stores are properly typed
-- [ ] Path aliases used consistently (@/)
+- [x] Path aliases used consistently (@/)
 - [x] Build succeeds without errors (`npm run dev`)

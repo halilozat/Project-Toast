@@ -1,4 +1,5 @@
 <script setup lang="ts">
+import ConfigurationPanel from '@/components/config/ConfigurationPanel.vue'
 </script>
 
 <template>
@@ -9,8 +10,7 @@
 
     <main class="app__content">
       <section class="app__panel app__panel--config">
-        <!-- ConfigurationPanel will be added in Task 2.2 -->
-        <div class="app__placeholder">Configuration Panel</div>
+        <ConfigurationPanel />
       </section>
 
       <section class="app__panel app__panel--preview">

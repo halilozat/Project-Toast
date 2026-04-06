@@ -41,7 +41,7 @@
 - Build AnimationSelector.vue (3 animation buttons)
 - Build ConfigurationPanel.vue (parent composing all controls)
 - Wire all components to configStore
-- **Status**: [ ]
+- **Status**: [x]
 
 ## Phase 3: Preview & Notification Display
 
