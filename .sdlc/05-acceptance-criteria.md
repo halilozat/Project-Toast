@@ -60,10 +60,10 @@
 
 ## AC-8: Progress Bar (Bonus)
 
-- [ ] Non-persistent notifications show a progress bar
-- [ ] Progress bar depletes over the configured duration
-- [ ] Persistent notifications do not show a progress bar
-- [ ] Progress bar color matches notification background (slightly lighter/darker)
+- [x] Non-persistent notifications show a progress bar
+- [x] Progress bar depletes over the configured duration
+- [x] Persistent notifications do not show a progress bar
+- [x] Progress bar color matches notification background (slightly lighter/darker)
 
 ## AC-9: Testing
 
