@@ -60,7 +60,7 @@
 - Render static ToastNotification inside preview area
 - Wire preview to configStore (reactive updates)
 - Add "Show Notification" button
-- **Status**: [ ]
+- **Status**: [x]
 
 ### Task 3.3: Notification Display System
 

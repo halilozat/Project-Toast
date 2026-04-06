@@ -21,9 +21,9 @@
 
 ## AC-3: Live Preview
 
-- [ ] Preview area shows notification with current config
-- [ ] Preview updates instantly on every config change (no delay)
-- [ ] Preview reflects all properties: type, title, message, colors, icon, close button
+- [x] Preview area shows notification with current config
+- [x] Preview updates instantly on every config change (no delay)
+- [x] Preview reflects all properties: type, title, message, colors, icon, close button
 
 ## AC-4: Notification Display
 

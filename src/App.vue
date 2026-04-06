@@ -1,5 +1,6 @@
 <script setup lang="ts">
 import ConfigurationPanel from '@/components/config/ConfigurationPanel.vue'
+import PreviewPanel from '@/components/preview/PreviewPanel.vue'
 </script>
 
 <template>
@@ -14,8 +15,7 @@ import ConfigurationPanel from '@/components/config/ConfigurationPanel.vue'
       </section>
 
       <section class="app__panel app__panel--preview">
-        <!-- PreviewPanel will be added in Task 3.2 -->
-        <div class="app__placeholder">Preview Panel</div>
+        <PreviewPanel />
       </section>
     </main>
   </div>
