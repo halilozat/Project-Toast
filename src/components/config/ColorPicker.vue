@@ -28,12 +28,14 @@ function onHexInput(event: Event): void {
         type="color"
         class="color-picker__swatch"
         :value="modelValue"
+        :aria-label="`${label} color picker`"
         @input="onColorInput"
       />
       <input
         type="text"
         class="color-picker__hex"
         :value="modelValue"
+        :aria-label="`${label} hex value`"
         maxlength="7"
         @change="onHexInput"
       />

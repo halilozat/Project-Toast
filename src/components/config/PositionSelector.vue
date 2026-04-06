@@ -14,6 +14,15 @@ const rows: Position[][] = [
   ['top-left', 'top-center', 'top-right'],
   ['bottom-left', 'bottom-center', 'bottom-right'],
 ]
+
+const POSITION_ARIA: Record<Position, string> = {
+  'top-left': 'Top Left',
+  'top-center': 'Top Center',
+  'top-right': 'Top Right',
+  'bottom-left': 'Bottom Left',
+  'bottom-center': 'Bottom Center',
+  'bottom-right': 'Bottom Right',
+}
 </script>
 
 <template>
@@ -26,6 +35,7 @@ const rows: Position[][] = [
           :key="position"
           class="position-selector__button"
           :class="{ 'position-selector__button--active': modelValue === position }"
+          :aria-label="POSITION_ARIA[position]"
           @click="emit('update:modelValue', position)"
         >
           {{ POSITION_LABELS[position] }}

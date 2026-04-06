@@ -22,11 +22,6 @@ const sliderValue = computed<number>({
 function onPersistentChange(event: Event): void {
   const checked = (event.target as HTMLInputElement).checked
   emit('update:persistent', checked)
-  if (checked) {
-    emit('update:modelValue', 0)
-  } else {
-    emit('update:modelValue', 3000)
-  }
 }
 </script>
 

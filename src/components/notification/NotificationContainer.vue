@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { useNotifications } from '@/composables/useNotifications'
-import type { Position } from '@/types/notification'
+import type { ActiveNotification, AnimationStyle, Position } from '@/types/notification'
 import ToastNotification from '@/components/notification/ToastNotification.vue'
 
 const { groupedByPosition, dismissNotification } = useNotifications()
@@ -14,16 +14,20 @@ const positions: Position[] = [
   'bottom-right',
 ]
 
-function getTransitionName(position: Position): string {
-  const direction = getDirection(position)
-  return `toast-slide-${direction}`
-}
-
 function getDirection(position: Position): string {
   if (position.includes('left')) return 'left'
   if (position.includes('right')) return 'right'
   if (position.startsWith('top')) return 'top'
   return 'bottom'
+}
+
+function getItemClass(notification: ActiveNotification): string {
+  const direction = getDirection(notification.position)
+  const style = notification.animation
+
+  if (style === 'fade') return 'toast-anim-fade'
+  if (style === 'bounce') return `toast-anim-bounce-${direction}`
+  return `toast-anim-slide-${direction}`
 }
 </script>
 
@@ -35,11 +39,12 @@ function getDirection(position: Position): string {
       class="notification-container"
       :class="`notification-container--${position}`"
     >
-      <TransitionGroup :name="getTransitionName(position)">
+      <TransitionGroup name="toast-anim">
         <div
           v-for="notification in groupedByPosition[position]"
           :key="notification.id"
           class="notification-container__item"
+          :class="getItemClass(notification)"
         >
           <ToastNotification
             :config="notification"
@@ -119,39 +124,51 @@ function getDirection(position: Position): string {
   }
 }
 
-// Slide transitions
-.toast-slide-right-enter-active,
-.toast-slide-left-enter-active,
-.toast-slide-top-enter-active,
-.toast-slide-bottom-enter-active {
+// Base transition timing
+.toast-anim-enter-active,
+.toast-anim-fade.toast-anim-enter-active,
+[class*='toast-anim-slide'].toast-anim-enter-active,
+[class*='toast-anim-bounce'].toast-anim-enter-active {
   animation-duration: 350ms;
   animation-timing-function: ease-out;
   animation-fill-mode: both;
 }
 
-.toast-slide-right-leave-active,
-.toast-slide-left-leave-active,
-.toast-slide-top-leave-active,
-.toast-slide-bottom-leave-active {
+.toast-anim-leave-active,
+.toast-anim-fade.toast-anim-leave-active,
+[class*='toast-anim-slide'].toast-anim-leave-active,
+[class*='toast-anim-bounce'].toast-anim-leave-active {
   animation-duration: 250ms;
   animation-timing-function: ease-in;
   animation-fill-mode: both;
 }
 
-.toast-slide-right-enter-active { animation-name: slide-in-right; }
-.toast-slide-right-leave-active { animation-name: slide-out-right; }
-.toast-slide-left-enter-active { animation-name: slide-in-left; }
-.toast-slide-left-leave-active { animation-name: slide-out-left; }
-.toast-slide-top-enter-active { animation-name: slide-in-top; }
-.toast-slide-top-leave-active { animation-name: slide-out-top; }
-.toast-slide-bottom-enter-active { animation-name: slide-in-bottom; }
-.toast-slide-bottom-leave-active { animation-name: slide-out-bottom; }
+// Fade
+.toast-anim-fade.toast-anim-enter-active { animation-name: fade-in; }
+.toast-anim-fade.toast-anim-leave-active { animation-name: fade-out; }
+
+// Slide
+.toast-anim-slide-right.toast-anim-enter-active { animation-name: slide-in-right; }
+.toast-anim-slide-right.toast-anim-leave-active { animation-name: slide-out-right; }
+.toast-anim-slide-left.toast-anim-enter-active { animation-name: slide-in-left; }
+.toast-anim-slide-left.toast-anim-leave-active { animation-name: slide-out-left; }
+.toast-anim-slide-top.toast-anim-enter-active { animation-name: slide-in-top; }
+.toast-anim-slide-top.toast-anim-leave-active { animation-name: slide-out-top; }
+.toast-anim-slide-bottom.toast-anim-enter-active { animation-name: slide-in-bottom; }
+.toast-anim-slide-bottom.toast-anim-leave-active { animation-name: slide-out-bottom; }
+
+// Bounce (enter with bounce, exit with slide)
+.toast-anim-bounce-right.toast-anim-enter-active { animation-name: bounce-in-right; }
+.toast-anim-bounce-right.toast-anim-leave-active { animation-name: slide-out-right; }
+.toast-anim-bounce-left.toast-anim-enter-active { animation-name: bounce-in-left; }
+.toast-anim-bounce-left.toast-anim-leave-active { animation-name: slide-out-left; }
+.toast-anim-bounce-top.toast-anim-enter-active { animation-name: bounce-in-top; }
+.toast-anim-bounce-top.toast-anim-leave-active { animation-name: slide-out-top; }
+.toast-anim-bounce-bottom.toast-anim-enter-active { animation-name: bounce-in-bottom; }
+.toast-anim-bounce-bottom.toast-anim-leave-active { animation-name: slide-out-bottom; }
 
 // Move transition for stacking reorder
-.toast-slide-right-move,
-.toast-slide-left-move,
-.toast-slide-top-move,
-.toast-slide-bottom-move {
+.toast-anim-move {
   transition: transform 250ms ease;
 }
 </style>
