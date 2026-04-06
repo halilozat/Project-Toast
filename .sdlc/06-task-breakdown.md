@@ -116,7 +116,7 @@
 - Test ToastNotification component: renders props, emits close
 - Test useNotifications composable: show, dismiss, auto-dismiss
 - Minimum 2 tests required, target 4+
-- **Status**: [ ]
+- **Status**: [x]
 
 ### Task 6.2: README & Final Review
 

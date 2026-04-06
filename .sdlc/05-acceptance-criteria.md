@@ -67,9 +67,9 @@
 
 ## AC-9: Testing
 
-- [ ] Minimum 2 Jest tests passing
-- [ ] Tests cover meaningful functionality (not just smoke tests)
-- [ ] `npm run test` executes without errors
+- [x] Minimum 2 Jest tests passing
+- [x] Tests cover meaningful functionality (not just smoke tests)
+- [x] `npm run test` executes without errors
 
 ## AC-10: Code Quality
 
