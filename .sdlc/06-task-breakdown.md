@@ -97,7 +97,7 @@
 - Build CodeExport.vue (dark code block + copy button)
 - Generate code string from current config (reactive)
 - Implement clipboard copy with visual feedback
-- **Status**: [ ]
+- **Status**: [x]
 
 ### Task 5.2: Polish & Refinements
 

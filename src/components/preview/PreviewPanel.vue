@@ -5,6 +5,7 @@ import { useConfigStore } from '@/stores/configStore'
 import type { NotificationConfig } from '@/types/notification'
 import ToastNotification from '@/components/notification/ToastNotification.vue'
 import PresetList from '@/components/preview/PresetList.vue'
+import CodeExport from '@/components/preview/CodeExport.vue'
 
 const configStore = useConfigStore()
 
@@ -41,6 +42,8 @@ const previewPositionClass = computed<string>(() => {
     </button>
 
     <PresetList />
+
+    <CodeExport />
   </div>
 </template>
 

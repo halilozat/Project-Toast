@@ -53,10 +53,10 @@
 
 ## AC-7: Code Export (Bonus)
 
-- [ ] Code export section shows current config as a JS object
-- [ ] Code updates in real-time with config changes
-- [ ] "Copy to Clipboard" button copies code to clipboard
-- [ ] Visual feedback on successful copy
+- [x] Code export section shows current config as a JS object
+- [x] Code updates in real-time with config changes
+- [x] "Copy to Clipboard" button copies code to clipboard
+- [x] Visual feedback on successful copy
 
 ## AC-8: Progress Bar (Bonus)
 
