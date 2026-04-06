@@ -108,6 +108,20 @@ npm run test       # Run all tests
 npm run test:watch # Run in watch mode
 ```
 
+## Future Improvements
+
+- **Dark/Light Theme Toggle** — Theme switcher for the builder interface using CSS custom properties
+- **Shareable URL** — Encode notification config as URL query params for easy sharing between developers
+- **Preset Default Preloads** — Ship with 3 example presets (Success, Error, Warning) on first launch
+- **Notification History Log** — Timestamped list of recently triggered notifications
+- **Import/Export Presets** — JSON-based preset sharing for team collaboration
+- **Keyboard Shortcuts** — `Ctrl+Enter` to show notification, `Ctrl+S` to save preset
+- **Max Stack Limit** — Configurable limit for simultaneous notifications with auto-dismiss overflow
+- **Drag & Drop Preset Reorder** — Reorder saved presets via drag and drop
+- **Color Contrast Checker** — WCAG AA/AAA compliance badge for selected background/text color pairs
+- **Notification Sound** — Optional audio feedback using Web Audio API
+- **Undo Last Dismiss** — Restore the most recently dismissed notification
+
 ## Documentation
 
 Detailed project documentation is available in the `.sdlc/` directory:
